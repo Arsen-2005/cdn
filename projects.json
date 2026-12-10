@@ -1,7 +1,7 @@
 [
      {
           "slug": "calm-mood",
-          "image": "/logos/calm-mood.png",
+          "image": "https://arsen-2005.github.io/cdn/logos/calm-mood.png",
           "title": {
                "hy": "Հանգիստ Տրամադրություն",
                "en": "Calm Mood"
@@ -16,7 +16,7 @@
      },
      {
           "slug": "arsenkids",
-          "image": "/logos/arsenkids.png",
+          "image": "https://arsen-2005.github.io/cdn/logos/arsenkids.png",
           "title": {
                "hy": "ArsenKids | ԱրսենՔիդս",
                "en": "ArsenKids"
@@ -31,7 +31,7 @@
      },
      {
           "slug": "scientific-crafts",
-          "image": "/logos/scientific-crafts.png",
+          "image": "https://arsen-2005.github.io/cdn/logos/scientific-crafts.png",
           "title": {
                "hy": "Գիտաֆիզիկա",
                "en": "Scientific Crafts"
@@ -46,7 +46,7 @@
      },
      {
           "slug": "cv-agir",
-          "image": "/logos/cv-agir.png",
+          "image": "https://arsen-2005.github.io/cdn/logos/cv-agir.png",
           "title": {
                "hy": "CV-ագիր",
                "en": "CV-agir"
@@ -61,7 +61,7 @@
      },
      {
           "slug": "harts",
-          "image": "/logos/harts.png",
+          "image": "https://arsen-2005.github.io/cdn/logos/harts.png",
           "title": {
                "hy": "Հարց (Բետա տարբերակ 2)",
                "en": "Harts (Beta 2)"
@@ -76,7 +76,7 @@
      },
      {
           "slug": "photo-by-arsen",
-          "image": "/logos/photo-by-arsen.png",
+          "image": "https://arsen-2005.github.io/cdn/logos/photo-by-arsen.png",
           "title": {
                "hy": "Photo By Arsen | Լուսանկարներ Արսենից",
                "en": "Photo By Arsen"
